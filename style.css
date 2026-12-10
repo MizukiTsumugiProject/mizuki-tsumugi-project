@@ -11,3 +11,10 @@
 
 /* Official museum cover, using the file uploaded by the master. */
 .museum-main-art{background-image:linear-gradient(90deg,rgba(15,10,40,.08),rgba(20,13,45,.04)),url('月夜の蝶園へ誘う三人の少女.png');background-size:100% 100%,contain;background-color:#100c20;background-repeat:no-repeat;background-position:center}
+
+/* Profile cards: two columns on wide screens, one on narrow screens. Keep original images uncropped. */
+#about .profile-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:22px}
+#about .profile-grid .profile-image-link{margin:0;display:flex;align-items:center;justify-content:center;min-width:0;border:1px solid #2d3154;border-radius:14px;background:#080817}
+#about .profile-grid .profile-card-image{width:100%;height:auto;max-height:none;object-fit:contain}
+#about .profile-pending{display:flex;align-items:center;justify-content:center;min-height:180px;border:1px dashed #625b7d;border-radius:14px;color:#aaa5bd;text-align:center;padding:24px}
+@media(max-width:800px){#about .profile-grid{grid-template-columns:minmax(0,1fr)}}
