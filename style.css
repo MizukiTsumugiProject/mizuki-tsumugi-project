@@ -6,11 +6,11 @@
 .museum-main-entry{cursor:default}.museum-main-art{cursor:default}.museum-entry-content{display:block;cursor:pointer;transition:background .2s ease;min-height:178px}.museum-entry-content:hover,.museum-entry-content:focus-visible{background:linear-gradient(135deg,#39244d,#1b2d50);outline:3px solid #ffbfeb;outline-offset:-5px}.museum-enter{display:flex;width:max-content;max-width:100%;margin:0 auto;justify-content:center;font-size:16px}.museum-main-entry:hover{transform:none;box-shadow:0 14px 45px rgba(0,0,0,.3)}
 
 /* Prior gallery-cover fallback: superseded by the official museum cover below. */
-.museum-main-art{min-height:0;aspect-ratio:1672 / 941;background-image:linear-gradient(90deg,rgba(15,10,40,.08),rgba(20,13,45,.04)),url('gallery-entrance.jpg'),url('HP用3人.png');background-size:100% 100%,contain,cover;background-position:center;background-repeat:no-repeat}
-@media(max-width:800px){.museum-main-art{min-height:0;aspect-ratio:1672 / 941}.museum-stars,.museum-art-title,.museum-moon{display:none}}
+.museum-main-art{min-height:0;aspect-ratio:2048 / 705;background-image:linear-gradient(90deg,rgba(15,10,40,.08),rgba(20,13,45,.04)),url('gallery-entrance.jpg'),url('HP用3人.png');background-size:100% 100%,contain,cover;background-position:center;background-repeat:no-repeat}
+@media(max-width:800px){.museum-main-art{min-height:0;aspect-ratio:2048 / 705}.museum-stars,.museum-art-title,.museum-moon{display:none}}
 
-/* Official museum cover (master upload on 2026-12-11, 1672x941). */
-.museum-main-art{background-image:linear-gradient(90deg,rgba(15,10,40,.08),rgba(20,13,45,.04)),url('ChatGPT 画像 2026年12月11日 08_28_00.png');background-size:100% 100%,contain;background-color:#100c20;background-repeat:no-repeat;background-position:center}
+/* Official museum cover (four-person panorama, 2048x705). */
+.museum-main-art{background-image:linear-gradient(90deg,rgba(15,10,40,.08),rgba(20,13,45,.04)),url('桜舞う夜のミュージアム散策.png');background-size:100% 100%,contain;background-color:#100c20;background-repeat:no-repeat;background-position:center}
 
 /* Profile cards: two columns on wide screens, one on narrow screens. Keep original images uncropped. */
 #about .profile-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:22px}
